@@ -1,3 +1,3 @@
 # Zugriff auf die Lexware-Datenbanken
 
-[Technischer Hintergrund](Technischer Hintergrund)
+[Technischer Hintergrund](Technical Background)
