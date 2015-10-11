@@ -16,11 +16,11 @@ Die firmenspezifische Datenbank befindet sich in einem Unterordner. Der Name des
 
 ## Ermittlung des Superuser-Passworts
 
-Zuerst öffnen wir eine Verbindung zur globalen Datenbank mit den Anmelde-Informationen ```_login_``` als Benutzernamen und ```92ab346d1c02cffc``` als Passwort.
+Zuerst öffnen wir eine Verbindung zur globalen Datenbank mit den Anmelde-Informationen ```_login_``` als Benutzernamen und ```92ab346d1c02cffc``` als Passwort (```_login_``` verschlüsselt).
 
 Dort können wir dann aus der Tabelle ```LEXGLOBAL.LXG_USER``` den Datensatz mit der ```USER_ID``` 0 auslesen und haben dort direkt das Passwort stehen.
 
-Das Passwort selbst steht verschlüsselt in der Datenbank und kann deshalb nicht zur Authentifikation für ein eigenes Programm verwendet werden.
+Das Passwort selbst steht verschlüsselt in der Datenbank. Mit dem Quelltext in diesem [Gist (LexwarePasswordEncryption.cs)](https://gist.github.com/fubar-coder/e099af6213da3125ea93) kann man die Lexware-Passwörter ent- und verschlüsseln.
 
 ## Ermittlung des Superuser-Login-Namens
 
