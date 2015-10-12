@@ -20,7 +20,7 @@ Zuerst öffnen wir eine Verbindung zur globalen Datenbank mit den Anmelde-Inform
 
 Dort können wir dann aus der Tabelle ```LEXGLOBAL.LXG_USER``` den Datensatz mit der ```USER_ID``` 0 auslesen und haben dort direkt das Passwort stehen.
 
-Das Passwort selbst steht verschlüsselt in der Datenbank. Mit dem Quelltext in diesem [Gist (LexwarePasswordEncryption.cs)](https://gist.github.com/fubar-coder/e099af6213da3125ea93) kann man die Lexware-Passwörter ent- und verschlüsseln. Der Schlüssel für die Ver- bzw. Entschlüsselung scheint immer ```LEXWARE``` zu sein.
+Das Passwort selbst steht verschlüsselt in der Datenbank. Der Schlüssel für die Ver- bzw. Entschlüsselung scheint immer ```LEXWARE``` zu sein.
 
 ## Ermittlung des Superuser-Login-Namens
 
